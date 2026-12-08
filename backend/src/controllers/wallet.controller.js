@@ -45,22 +45,27 @@ export const getWalletBalance = async (req, res) => {
 export const requestWithdrawal = async (req, res) => {
   try {
     const { amount, bankName, accountNumber, accountName } = req.body;
-    const adminFee = 7000;
+    const ADMIN_FEE = 7000;
 
     if (req.user.role !== "freelancer") {
       return res.status(403).json({ message: "Only freelancers can request withdrawals" });
     }
 
-    if (!amount || !bankName || !accountNumber || !accountName) {
+    if (amount === undefined || !bankName || !accountNumber || !accountName) {
       return res.status(400).json({ message: "All fields are required" });
     }
 
-    if (amount < 100000) {
+    const numericAmount = Number(amount);
+    if (!Number.isFinite(numericAmount) || numericAmount < 100000) {
       return res.status(400).json({ message: "Minimum withdrawal is Rp 100.000" });
     }
 
-    const ADMIN_FEE = 7000; // Admin fee: Rp 7.000
-    const totalAmount = amount + ADMIN_FEE;
+    const cleanAccountNumber = String(accountNumber).trim();
+    if (!/^\d{5,25}$/.test(cleanAccountNumber)) {
+      return res.status(400).json({ message: "Invalid bank account number" });
+    }
+
+    const totalAmount = numericAmount + ADMIN_FEE;
 
     const user = await User.findById(req.user._id);
 
@@ -90,24 +95,23 @@ export const requestWithdrawal = async (req, res) => {
       return res.status(400).json({
         message: `Insufficient balance. Required: Rp ${totalAmount.toLocaleString(
           "id-ID"
-        )} (Amount: Rp ${amount.toLocaleString("id-ID")} + Admin Fee: Rp ${ADMIN_FEE.toLocaleString("id-ID")})`,
+        )} (Amount: Rp ${numericAmount.toLocaleString("id-ID")} + Admin Fee: Rp ${ADMIN_FEE.toLocaleString("id-ID")})`,
       });
     }
 
-    // Deduct admin fee immediately
     await User.findByIdAndUpdate(req.user._id, {
       $inc: { walletBalance: -ADMIN_FEE },
     });
 
     const withdrawal = new Withdrawal({
       freelancerId: req.user._id,
-      amount,
-      bankName,
-      accountNumber,
-      accountName,
+      amount: numericAmount,
+      bankName: String(bankName).trim(),
+      accountNumber: cleanAccountNumber,
+      accountName: String(accountName).trim(),
       status: "pending",
       adminFee: ADMIN_FEE,
-      autoCompleteAt: new Date(Date.now() + 2 * 60 * 1000), // 2 menit dari sekarang (sinkron dengan cron)
+      autoCompleteAt: new Date(Date.now() + 2 * 60 * 1000),
     });
 
     await withdrawal.save();
