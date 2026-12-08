@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { useParams, useSearchParams, useNavigate } from "react-router-dom";
-import { useReviewStore } from "../store/useReviewStore";
-import { useOrderStore } from "../store/useOrderStore";
-import DashboardLayout from "../components/DashboardLayout";
-import StarRating from "../components/StarRating";
+import { useReviewStore } from "../../store/useReviewStore";
+import { useOrderStore } from "../../store/useOrderStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import StarRating from "../../components/common/StarRating";
 import { Star } from "lucide-react";
 import toast from "react-hot-toast";
 

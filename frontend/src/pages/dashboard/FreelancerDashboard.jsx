@@ -1,9 +1,9 @@
 import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
-import { useAuthStore } from "../store/useAuthStore";
-import { useServiceStore } from "../store/useServiceStore";
-import { useOrderStore } from "../store/useOrderStore";
-import DashboardLayout from "../components/DashboardLayout";
+import { useAuthStore } from "../../store/useAuthStore";
+import { useServiceStore } from "../../store/useServiceStore";
+import { useOrderStore } from "../../store/useOrderStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
 import { Plus, FileText, DollarSign, TrendingUp, Package, Star, Clock, CheckCircle } from "lucide-react";
 
 const FreelancerDashboard = () => {

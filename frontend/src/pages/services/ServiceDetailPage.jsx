@@ -1,13 +1,13 @@
 import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { useServiceStore } from "../store/useServiceStore";
-import { useReviewStore } from "../store/useReviewStore";
-import DashboardLayout from "../components/DashboardLayout";
-import StarRating from "../components/StarRating";
-import LoadingSpinner from "../components/LoadingSpinner";
+import { useServiceStore } from "../../store/useServiceStore";
+import { useReviewStore } from "../../store/useReviewStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import StarRating from "../../components/common/StarRating";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
 import { Clock, RefreshCcw, Check, User as UserIcon, Star, Calendar } from "lucide-react";
-import Sidebar from "../components/Sidebar";
-import Footer from "../components/Footer";
+import Sidebar from "../../components/layout/Sidebar";
+import Footer from "../../components/layout/Footer";
 
 const ServiceDetailPage = () => {
   const { id } = useParams();

@@ -1,6 +1,6 @@
 import { Link as RouterLink, useNavigate, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { useAuthStore } from "../store/useAuthStore";
+import { useAuthStore } from "../../store/useAuthStore";
 import { Eye, EyeOff, Mail, Lock, DollarSign, Shield, Users } from "lucide-react";
 
 const LoginPage = () => {

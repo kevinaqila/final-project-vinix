@@ -1,12 +1,12 @@
 import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { useServiceStore } from "../store/useServiceStore";
-import { useReviewStore } from "../store/useReviewStore";
-import DashboardLayout from "../components/DashboardLayout";
-import LoadingSpinner from "../components/LoadingSpinner";
-import StarRating from "../components/StarRating";
+import { useServiceStore } from "../../store/useServiceStore";
+import { useReviewStore } from "../../store/useReviewStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
+import StarRating from "../../components/common/StarRating";
 import { User, Calendar, Briefcase, Star, MessageSquare, Award, Package, MapPin, TrendingUp, Target, Clock, Flag, Shield } from "lucide-react";
-import { axiosInstance } from "../lib/axios";
+import { axiosInstance } from "../../lib/axios";
 import toast from "react-hot-toast";
 
 const PublicProfilePage = () => {

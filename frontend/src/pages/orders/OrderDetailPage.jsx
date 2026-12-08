@@ -1,12 +1,12 @@
 import { useState, useEffect, useRef } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { useAuthStore } from "../store/useAuthStore";
-import { useOrderStore } from "../store/useOrderStore";
-import { useMessageStore } from "../store/useMessageStore";
-import DashboardLayout from "../components/DashboardLayout";
-import LoadingSpinner from "../components/LoadingSpinner";
-import ConfirmModal from "../components/ConfirmModal";
-import InputModal from "../components/InputModal";
+import { useAuthStore } from "../../store/useAuthStore";
+import { useOrderStore } from "../../store/useOrderStore";
+import { useMessageStore } from "../../store/useMessageStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
+import ConfirmModal from "../../components/modals/ConfirmModal";
+import InputModal from "../../components/modals/InputModal";
 import {
   Clock,
   CheckCircle2,

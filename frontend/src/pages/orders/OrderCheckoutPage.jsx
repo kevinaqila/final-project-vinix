@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 import { useParams, useNavigate, useSearchParams } from "react-router-dom";
-import { useServiceStore } from "../store/useServiceStore";
-import { useOrderStore } from "../store/useOrderStore";
-import DashboardLayout from "../components/DashboardLayout";
-import LoadingSpinner from "../components/LoadingSpinner";
+import { useServiceStore } from "../../store/useServiceStore";
+import { useOrderStore } from "../../store/useOrderStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
 import { Clock, RefreshCcw, Check, AlertCircle, CreditCard, Wallet as WalletIcon } from "lucide-react";
 import toast from "react-hot-toast";
 

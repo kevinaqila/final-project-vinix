@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
-import { useWalletStore } from "../store/useWalletStore";
-import DashboardLayout from "../components/DashboardLayout";
-import LoadingSpinner from "../components/LoadingSpinner";
-import ConfirmModal from "../components/ConfirmModal";
+import { useWalletStore } from "../../store/useWalletStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
+import ConfirmModal from "../../components/modals/ConfirmModal";
 import {
   Wallet as WalletIcon,
   ArrowDownToLine,

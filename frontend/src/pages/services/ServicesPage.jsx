@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
-import { useServiceStore } from "../store/useServiceStore";
-import DashboardLayout from "../components/DashboardLayout";
-import ServiceCardSkeleton from "../components/skeletons/ServiceCardSkeleton";
-import StarRating from "../components/StarRating";
+import { useServiceStore } from "../../store/useServiceStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import ServiceCardSkeleton from "../../components/skeletons/ServiceCardSkeleton";
+import StarRating from "../../components/common/StarRating";
 import { Search, Filter, Package } from "lucide-react";
 
 const ServicesPage = () => {

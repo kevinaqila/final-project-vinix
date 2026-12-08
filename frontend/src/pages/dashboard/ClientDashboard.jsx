@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import DashboardLayout from "../components/DashboardLayout";
+import DashboardLayout from "../../components/layout/DashboardLayout";
 import { Search, FileText, DollarSign, MessageSquare, Briefcase, ShoppingCart, Clock, CheckCircle } from "lucide-react";
-import { useOrderStore } from "../store/useOrderStore";
-import StatsCard from "../components/StatsCard";
+import { useOrderStore } from "../../store/useOrderStore";
+import StatsCard from "../../components/common/StatsCard";
 
 const ClientDashboard = () => {
   const navigate = useNavigate();

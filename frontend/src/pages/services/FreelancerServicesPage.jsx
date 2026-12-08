@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { useServiceStore } from "../store/useServiceStore";
-import DashboardLayout from "../components/DashboardLayout";
-import LoadingSpinner from "../components/LoadingSpinner";
-import StarRating from "../components/StarRating";
+import { useServiceStore } from "../../store/useServiceStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
+import StarRating from "../../components/common/StarRating";
 import { Plus, Edit, Trash2, Package, DollarSign } from "lucide-react";
 import toast from "react-hot-toast";
 

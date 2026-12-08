@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { useOrderStore } from "../store/useOrderStore";
-import DashboardLayout from "../components/DashboardLayout";
-import OrderCardSkeleton from "../components/skeletons/OrderCardSkeleton";
+import { useOrderStore } from "../../store/useOrderStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import OrderCardSkeleton from "../../components/skeletons/OrderCardSkeleton";
 import { Clock, CheckCircle2, Package, AlertCircle, XCircle, RefreshCcw } from "lucide-react";
 import toast from "react-hot-toast";
 

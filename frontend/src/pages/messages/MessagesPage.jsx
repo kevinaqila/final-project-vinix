@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-import { useMessageStore } from "../store/useMessageStore";
-import { useAuthStore } from "../store/useAuthStore";
-import DashboardLayout from "../components/DashboardLayout";
-import LoadingSpinner from "../components/LoadingSpinner";
+import { useMessageStore } from "../../store/useMessageStore";
+import { useAuthStore } from "../../store/useAuthStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
+import LoadingSpinner from "../../components/common/LoadingSpinner";
 import { Send, MessageSquare, ArrowLeft } from "lucide-react";
 import toast from "react-hot-toast";
 

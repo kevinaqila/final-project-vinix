@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useAuthStore } from "../store/useAuthStore";
+import { useAuthStore } from "../../store/useAuthStore";
 import { User, BookOpen, Award, Briefcase, FileText, ArrowLeft } from "lucide-react";
 
 const FreelancerOnboardingPage = () => {

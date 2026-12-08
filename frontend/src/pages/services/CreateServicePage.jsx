@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useServiceStore } from "../store/useServiceStore";
-import DashboardLayout from "../components/DashboardLayout";
+import { useServiceStore } from "../../store/useServiceStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
 import { Plus, X, ChevronLeft, ChevronRight, Check } from "lucide-react";
 import toast from "react-hot-toast";
 

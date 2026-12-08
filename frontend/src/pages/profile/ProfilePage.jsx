@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { useAuthStore } from "../store/useAuthStore";
-import DashboardLayout from "../components/DashboardLayout";
+import { useAuthStore } from "../../store/useAuthStore";
+import DashboardLayout from "../../components/layout/DashboardLayout";
 import { User as UserIcon, MapPin, Briefcase, Award, Edit2, Save, X, Camera, Plus, Trash2 } from "lucide-react";
 import toast from "react-hot-toast";
 

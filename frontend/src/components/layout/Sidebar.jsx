@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import { useAuthStore } from "../store/useAuthStore";
-import { useMessageStore } from "../store/useMessageStore";
-import useSidebarState from "../hooks/useSidebarState";
+import { useAuthStore } from "../../store/useAuthStore";
+import { useMessageStore } from "../../store/useMessageStore";
+import useSidebarState from "../../hooks/useSidebarState";
 import {
   Menu,
   X,

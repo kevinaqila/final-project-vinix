@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { useAuthStore } from "../store/useAuthStore";
+import { useAuthStore } from "../../store/useAuthStore";
 import { Eye, EyeOff, Mail, Lock, User, DollarSign, Shield, Users, AlertCircle } from "lucide-react";
 
 const SignUpPage = () => {
